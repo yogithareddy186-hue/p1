@@ -1,0 +1,79 @@
+
+body, html, #root { margin:0; font-family:"Segoe UI", sans-serif; min-height:100vh; }
+
+/* Dark Mode */
+.app.dark { background:#121212; color:#eee; }
+.app.dark .knowledge-card { background: linear-gradient(135deg,#1e1e1e,#333); color:#eee; }
+.app.dark .app-header { background:#1b1b1b; }
+.app.dark .app-footer { background:#1b1b1b; }
+.app.dark input { background:#333; color:#eee; }
+
+/* Header */
+.app-header { background:linear-gradient(90deg,#ff7e5f,#feb47b); color:white; padding:20px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.1);}
+.app-header h1 { margin:0; font-size:2em;}
+.header-controls { display:flex; justify-content:center; align-items:center; margin-top:10px; gap:10px;}
+.search-bar { padding:6px 12px; border-radius:25px; border:none; outline:none; width:200px; }
+.mode-btn { background:transparent; border:none; font-size:1.5em; cursor:pointer; color:white; }
+
+/* Navigation buttons */
+.nav-buttons { margin-top:10px; display:flex; justify-content:center; gap:10px;}
+.nav-buttons button { padding:8px 18px; border-radius:20px; border:none; cursor:pointer; background:white; color:#ff7e5f; font-weight:bold; transition:0.3s;}
+.nav-buttons button:hover { background:#ffd27f; color:#333;}
+.details-text {
+  white-space: pre-line;
+   /* preserves line breaks and lists */
+  font-size: 1em;
+  line-height: 1.6;
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+}
+.detail-section {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 10px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.section-header .icon {
+  font-size: 1.2em;
+}
+
+.section-header .toggle {
+  margin-left: auto;
+}
+
+.section-content {
+  margin-top: 8px;
+  padding-left: 28px;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+/* Knowledge Grid */
+.knowledge-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; padding:25px;}
+.knowledge-card { background:linear-gradient(135deg,#ffecd2,#fcb69f); padding:20px; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.1); transition: transform 0.3s;}
+.knowledge-card:hover { transform:translateY(-8px);}
+.knowledge-card h2 { margin:0;}
+.knowledge-card p { color:#555;}
+.knowledge-card button { margin-top:12px; padding:8px 18px; border:none; border-radius:25px; background:#ff7e5f; color:white; cursor:pointer; font-weight:bold;}
+.knowledge-card button:hover { background:#feb47b; transform:scale(1.05);}
+
+/* Pages */
+.page { padding:20px;}
+
+/* No results */
+.no-results { text-align:center; font-style:italic; color:#888; }
+
+/* Footer */
+.app-footer { text-align:center; padding:15px; background:linear-gradient(90deg,#ff7e5f,#feb47b); color:white; font-weight:bold;}
